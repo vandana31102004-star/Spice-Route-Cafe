@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Spice Route Café and book a table for your visit.">
+    <title>Contact | Spice Route Café</title>
+</head>
+
+<body id="top">
+
+    <!-- Author: Vandana J | Date: 27-11-2026 -->
+
+    <header>
+        <h1>Contact Spice Route Café</h1>
+
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html" aria-current="page">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Contact Us</h2>
+
+        <p>
+            Phone:
+            <a href="tel:+918006000000">Call +91 80000 60000</a>
+        </p>
+
+        <p>
+            Email:
+            <a href="mailto:hello@spiceroute.example">hello@spiceroute.example</a>
+        </p>
+
+        <hr>
+
+        <h2>Book a Table</h2>
+
+        <form action="#" method="post">
+
+            <p>
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="name" required>
+            </p>
+
+            <p>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+            </p>
+
+            <p>
+                <label for="phone">Phone Number:</label>
+                <input type="tel" id="phone" name="phone" required>
+            </p>
+
+            <p>
+                <label for="date">Reservation Date:</label>
+                <input type="date" id="date" name="date" required>
+            </p>
+
+            <p>
+                <label for="time">Reservation Time:</label>
+                <input type="time" id="time" name="time" required>
+            </p>
+
+            <p>
+                <label for="guests">Number of Guests:</label>
+                <input type="number" id="guests" name="guests"
+                       min="1" max="10" required>
+            </p>
+
+            <fieldset>
+                <legend>Choose Your Seating:</legend>
+
+                <p>
+                    <input type="radio" id="indoor"
+                           name="seating" value="Indoor" required>
+                    <label for="indoor">Indoor</label>
+                </p>
+
+                <p>
+                    <input type="radio" id="outdoor"
+                           name="seating" value="Outdoor">
+                    <label for="outdoor">Outdoor</label>
+                </p>
+            </fieldset>
+
+            <p>
+                <label for="occasion">Occasion:</label>
+                <select id="occasion" name="occasion" required>
+                    <option value="">Select an occasion</option>
+                    <option value="Birthday">Birthday</option>
+                    <option value="Anniversary">Anniversary</option>
+                    <option value="Meeting">Meeting</option>
+                    <option value="Other">Other</option>
+                </select>
+            </p>
+
+            <p>
+                <label for="requests">Special Requests:</label>
+                <textarea id="requests" name="requests"
+                          rows="4" cols="30"></textarea>
+            </p>
+
+            <p>
+                <input type="checkbox" id="agree"
+                       name="agree" value="yes" required>
+                <label for="agree">
+                    I agree to the reservation policy.
+                </label>
+            </p>
+
+            <button type="submit">Book Now</button>
+
+        </form>
+
+        <p><a href="#top">Back to Top</a></p>
+    </main>
+
+    <footer>
+        <p>Copyright 2026 Spice Route Café.</p>
+    </footer>
+
+</body>
+</html>
